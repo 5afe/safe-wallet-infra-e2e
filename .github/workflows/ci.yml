@@ -11,7 +11,7 @@ jobs:
   prettier:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: '20.10.x'
@@ -22,7 +22,7 @@ jobs:
   es-lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: '20.10.x'
@@ -42,7 +42,7 @@ jobs:
       THIRD_PRIVATE_KEY: ${{ secrets.THIRD_PRIVATE_KEY }}
       THIRD_WALLET_ADDRESS: ${{ secrets.THIRD_WALLET_ADDRESS }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: '20.10.x'
@@ -62,7 +62,7 @@ jobs:
       THIRD_PRIVATE_KEY: ${{ secrets.THIRD_PRIVATE_KEY }}
       THIRD_WALLET_ADDRESS: ${{ secrets.THIRD_WALLET_ADDRESS }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: '20.10.x'
